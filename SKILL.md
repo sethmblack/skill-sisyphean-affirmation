@@ -3,8 +3,9 @@ name: sisyphean-affirmation
 description: Transform any repetitive, seemingly futile task into a source of meaning through consciousness, ownership, and engagement - finding happiness in the struggle itself rather than the goal.
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.0.4988
   author: sethmblack
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
 - sisyphean-affirmation
